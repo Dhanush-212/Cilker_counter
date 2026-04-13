@@ -36,4 +36,4 @@ A simple and interactive React application that counts button clicks.
 
 ```bash
 npm install
-npm start
+npm start# Cilker_counter
